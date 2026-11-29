@@ -9,6 +9,7 @@ import { HSV_293S_3Definition } from './HSV-293S-3.js'
 import { HSV_293S_2Definition } from './HSV-293S-2.js'
 import { M18V3Definition } from './M18V3.js'
 import { VSDinsideM18Definition } from './VSDinside-M18.js'
+import { VSDinside_N4_ProDefinition } from './VSDinside-N4-Pro.js'
 import { Ajaz_AKP153Definition } from './Ajazz-AKP153.js'
 import { Ajaz_AKP153EDefinition } from './Ajazz-AKP153E.js'
 import { Ajaz_AKP03EDefinition } from './Ajazz-AKP03E.js'
@@ -95,4 +96,5 @@ export const AllModels: StreamDockModelDefinition[] = [
 	N1_Definition,
 	Ajaz_AKP05EDefinition,
 	soomfon_CN002Definition,
+	VSDinside_N4_ProDefinition,
 ]
