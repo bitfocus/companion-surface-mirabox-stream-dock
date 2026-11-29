@@ -310,7 +310,7 @@ export const N4_1234Definition: StreamDockModelDefinition = {
 			column: 0,
 			name: 'Strip 1',
 			resolutionx: 176,
-			resolutiony: 124,
+			resolutiony: 112,
 		},
 		{
 			type: 'lcd',
@@ -319,7 +319,7 @@ export const N4_1234Definition: StreamDockModelDefinition = {
 			column: 1,
 			name: 'Strip 2',
 			resolutionx: 176,
-			resolutiony: 124,
+			resolutiony: 112,
 		},
 		{
 			type: 'lcd',
@@ -328,7 +328,7 @@ export const N4_1234Definition: StreamDockModelDefinition = {
 			column: 2,
 			name: 'Strip 3',
 			resolutionx: 176,
-			resolutiony: 124,
+			resolutiony: 112,
 		},
 		{
 			type: 'lcd',
@@ -337,7 +337,7 @@ export const N4_1234Definition: StreamDockModelDefinition = {
 			column: 3,
 			name: 'Strip 4',
 			resolutionx: 176,
-			resolutiony: 124,
+			resolutiony: 112,
 		},
 	],
 }
