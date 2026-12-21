@@ -1091,7 +1091,7 @@ __metadata:
     eslint: "npm:^10.13.0"
     husky: "npm:^9.1.7"
     lint-staged: "npm:^17.6.0"
-    node-hid: "npm:^3.4.0"
+    node-hid: "npm:^3.5.0"
     prettier: "npm:^3.9.10"
     rimraf: "npm:^6.1.3"
     tsx: "npm:^4.23.15"
@@ -2060,16 +2060,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"node-hid@npm:^3.4.0":
-  version: 3.4.0
-  resolution: "node-hid@npm:3.4.0"
+"node-hid@npm:^3.5.0":
+  version: 3.5.0
+  resolution: "node-hid@npm:3.5.0"
   dependencies:
     node-addon-api: "npm:^8.9.0"
     node-gyp: "npm:latest"
     pkg-prebuilds: "npm:^1.1.0"
   bin:
     hid-showdevices: src/show-devices.js
-  checksum: 10c0/701321d6a76b3ec8a92f6ffdf04dfab3eaf11616047c825c3c2592cd362f9d677a262d1eaf7c24ab26d8f437485278f61a93be97aa7e0137fe1e24ef08a48e30
+  checksum: 10c0/f344cbecd36c734a1dc3ad4cd37c2d8ccd49faa6dbc5030c7a04ecf105d3c271c93b2dd771a10c67543311f13c57c2f19607ed53be183aa07f4a8768ca3db18f
   languageName: node
   linkType: hard
 
