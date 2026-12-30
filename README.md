@@ -12,9 +12,18 @@ While developing the module, by using `yarn dev` the compiler will be run in wat
 
 ## Version History
 
-### Unreleased
+### 1.4.0 (2026-12-30)
 
+- feat: add soomfon Stream Controller Plus (CN003)
+- feat: add Streonor S6
+- feat: add Streonor S32
+- feat: add VSDinside Stream Dock N4 Pro
+- feat: add VSDinside XL
+- feat: recognise Mirabox Stream Dock N4 Pro with USB product id 0x1008
 - feat: Mirabox Stream Dock N4 Pro rotary encoder RGB LEDs
+- fix: N1 pincode layout
+- fix: N3 button images rotated 90 degrees
+- chore: update to surface api 1.3 and node26
 
 ### 1.3.0 (2026-10-20)
 
