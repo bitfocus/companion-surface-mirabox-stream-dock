@@ -2,7 +2,7 @@ import type { StreamDockModelDefinition } from './list.js'
 
 export const N1_Definition: StreamDockModelDefinition = {
 	productName: 'Stream Dock N1',
-	iconRotation: 270,
+	iconRotation: 0,
 	pincodePositions: {
 		pincode: [0, 0],
 		7: [0, 1],

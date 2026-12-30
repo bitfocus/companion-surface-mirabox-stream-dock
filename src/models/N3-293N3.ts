@@ -2,7 +2,7 @@ import type { StreamDockModelDefinition } from './list.js'
 
 export const N3_293N3Definition: StreamDockModelDefinition = {
 	productName: 'Stream Dock N3',
-	iconRotation: 270,
+	iconRotation: 90,
 	usbIds: [
 		// TODO: verify these
 		{

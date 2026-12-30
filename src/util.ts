@@ -10,7 +10,7 @@ export function getControlIdFromXy(column: number, row: number): string {
 
 export function translateRotation(rotation: number | null): imageRs.RotationMode | null {
 	if (rotation === 90) return 'CW270'
-	if (rotation === -90) return 'CW90'
+	if (rotation === -90 || rotation === 270) return 'CW90'
 	if (rotation === 180) return 'CW180'
 	return null
 }
