@@ -42,7 +42,7 @@ export class MiraboxWrapper implements SurfaceInstance {
 		this.#surfaceId = surfaceId
 		this.#context = context
 
-		this.#streamDock.on('error', (e) => context.disconnect(e as any))
+		this.#streamDock.on('error', (e) => context.disconnect(e))
 
 		this.#streamDock.on('down', (control) => {
 			this.#context.keyDownById(getControlId(control))
