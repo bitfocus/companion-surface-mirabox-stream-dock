@@ -54,9 +54,7 @@ export function hsvToRgb(h: number, s: number, v: number): [number, number, numb
 	const hp = (h % 360) / 60
 	const x = c * (1 - Math.abs((hp % 2) - 1))
 
-	let rf = 0,
-		gf = 0,
-		bf = 0
+	let rf: number, gf: number, bf: number
 
 	if (hp >= 0 && hp < 1) {
 		rf = c
