@@ -20,6 +20,7 @@ import { StreonorS32Definition } from './Streonor-S32.js'
 import { N1_Definition } from './N1.js'
 import { Ajaz_AKP05EDefinition } from './Ajazz-AKP05E.js'
 import { soomfon_CN002Definition } from './soomfon-CN002.js'
+import { VSDinside_XLDefinition } from './VSDinside_XL.js'
 import { soomfon_CN003Definition } from './soomfon-CN003.js'
 
 export interface StreamDockModelDefinition {
@@ -100,6 +101,7 @@ export const AllModels: StreamDockModelDefinition[] = [
 	N1_Definition,
 	Ajaz_AKP05EDefinition,
 	soomfon_CN002Definition,
+	VSDinside_XLDefinition,
 	VSDinside_N4_ProDefinition,
 	StreonorS32Definition,
 	soomfon_CN003Definition,
